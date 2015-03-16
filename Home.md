@@ -10,5 +10,5 @@ The **New Goal System** (NGS version 3) is a Soar library to support faster deve
 ## Getting Started ##
 
   1. [Check out the code]https://github.com/soartech/new-goal-system.git
-  2. Read the [README](https://github.com/soartech/new-goal-system/blob/master/README.txt) file for how to use with [JSoar](https://github.com/soartech/jsoar) and [CSoar](http://sitemaker.umich.edu/soar/home)
+  2. Read the [README](https://github.com/soartech/new-goal-system/blob/master/README.txt) file for how to use with [JSoar](https://github.com/soartech/jsoar) and [CSoar](https://github.com/SoarGroup/Soar)
   3. There a full and quick start guide in the [documentation folder](https://github.com/soartech/new-goal-system/tree/master/documentation)
